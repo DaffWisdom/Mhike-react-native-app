@@ -3,12 +3,11 @@ import * as SQLite from 'expo-sqlite';
 /**
  * Opens the SQLite database, switches foreign keys on and creates/migrates the schema.
  *
- * This is the React Native counterpart of Android's db/DatabaseHelper.java. The file
- * name and schema version are identical on both apps, and the CREATE TABLE statements
- * below are copied verbatim from the Android DDL so the report can show one schema.
+ * Dedicated database for the React Native app ('mhike_react.db') so it remains separate
+ * from the native Android app ('mhike.db').
  */
 
-export const DATABASE_NAME = 'mhike.db';
+export const DATABASE_NAME = 'mhike_react.db';
 
 /**
  * v1 = hikes only, v2 added observations, v3 added user accounts and gave hikes an
